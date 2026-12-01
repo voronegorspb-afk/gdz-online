@@ -1,0 +1,8 @@
+{
+  "name": "gdz-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Русскоязычный сайт ГДЗ с каталогом, поиском и панелью администратора",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
